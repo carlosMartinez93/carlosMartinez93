@@ -1,6 +1,6 @@
 # Carlos Martinez
 
-Analytics Engineer and Data Analyst in Rio de Janeiro, with 4+ years across finance, marketing and revenue operations.
+Data Analyst and Analytics Engineer in Rio de Janeiro, with 4+ years across finance, marketing and revenue operations.
 My background is in Electrical Engineering, so energy is where I go deepest.
 
 I build data projects from the public source to the answer, and I write down what the data cannot support.
