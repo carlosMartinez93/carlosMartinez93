@@ -1,16 +1,47 @@
-## Hi there 👋
+# Carlos Martinez
 
-<!--
-**carlosMartinez93/carlosMartinez93** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Analytics Engineer and Data Analyst in Rio de Janeiro, with 4+ years across finance, marketing and revenue operations.
+My background is in Electrical Engineering, so energy is where I go deepest.
 
-Here are some ideas to get you started:
+I build data projects from the public source to the answer, and I write down what the data cannot support.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+[LinkedIn](https://www.linkedin.com/in/carlos-henrique-calvo-martinez-044ab9124/)
+
+## Featured projects
+
+### [Fuel Weather ELT](https://github.com/carlosMartinez93/Fuel_Weather_ELT)
+
+**Question:** does rainfall in sugarcane regions help explain ethanol and gasoline prices in Brazil?
+
+**Answer:** not in this data. I tested 90 combinations of state, product and time lag, and none stayed significant after seasonal adjustment and correction for multiple tests.
+
+**What runs today:** a daily ELT on GitHub Actions and a public fuel price dashboard fed by the same pipeline.
+
+`Python` `BigQuery` `dbt` `GitHub Actions` · [Live dashboard](https://carlosmartinez93.github.io/Fuel_Weather_ELT/dashboard/) · [dbt docs](https://carlosmartinez93.github.io/Fuel_Weather_ELT/)
+
+### [ONS Energy Pipeline](https://github.com/carlosMartinez93/ons-energy-pipeline)
+
+**Question:** how does the generation mix relate to the marginal cost of electricity in each region of Brazil's grid?
+
+**What it delivers:** tested dbt models that bring hourly generation and half-hourly cost data to a single grain.
+
+**Worth a look:** the 768 missing cost rows, traced to four full days with no published data. A dbt test now fails if a new gap appears.
+
+`Python` `BigQuery` `dbt` `GitHub Actions`
+
+### [Brazilian Energy Matrix](https://github.com/carlosMartinez93/brazil-energy-matrix)
+
+**Question:** how has Brazil's electricity mix changed since 2016?
+
+**Answer:** wind generation grew from 30.7 TWh in 2016 to 115.4 TWh in 2025. Hydro is still the largest source, with 57.7% of generation in 2025.
+
+**Worth a look:** the solar series jumps in May 2023, so the dashboard refuses to compare years across that break.
+
+`Python` `Plotly Dash` `SQL` `pytest` · built on the ONS Energy Pipeline above
+
+## Tools
+
+- **Modeling and SQL:** dbt, BigQuery, DuckDB
+- **Python:** pandas, Plotly Dash, Streamlit
+- **BI:** Power BI (DAX, star schema)
+- **Automation:** GitHub Actions
