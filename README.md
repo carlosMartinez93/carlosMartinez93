@@ -5,7 +5,7 @@ My background is in Electrical Engineering, so energy is where I go deepest.
 
 I build data projects from the public source to the answer, and I write down what the data cannot support.
 
-[LinkedIn](https://www.linkedin.com/in/carlos-henrique-calvo-martinez-044ab9124/)
+[Portfolio site](https://carlosmartinez93.github.io) · [LinkedIn](https://www.linkedin.com/in/carlos-henrique-calvo-martinez-044ab9124/)
 
 ## Featured projects
 
@@ -22,6 +22,8 @@ I build data projects from the public source to the answer, and I write down wha
 ### [ONS Energy Pipeline](https://github.com/carlosMartinez93/ons-energy-pipeline)
 
 **Question:** how does the generation mix relate to the marginal cost of electricity in each region of Brazil's grid?
+
+**Answer:** in 2024, marginal cost in the Southeast went from about R$ 7/MWh in January to June to R$ 516/MWh in October, after months of weak river inflow. The 05h to 13h hours and Sundays were cheaper in every year from 2021 to 2025.
 
 **What it delivers:** tested dbt models that bring hourly generation and half-hourly cost data to a single grain.
 
