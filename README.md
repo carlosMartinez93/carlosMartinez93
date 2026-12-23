@@ -1,11 +1,25 @@
 # Carlos Martinez
 
-Data Analyst and Analytics Engineer in Rio de Janeiro, with 4+ years across finance, marketing and revenue operations.
+Data Analyst in Rio de Janeiro, with 4+ years across finance, marketing and revenue operations.
 My background is in Electrical Engineering, so energy is where I go deepest.
 
 I build data projects from the public source to the answer, and I write down what the data cannot support.
 
 [Portfolio site](https://carlosmartinez93.github.io) · [LinkedIn](https://www.linkedin.com/in/carlos-henrique-calvo-martinez-044ab9124/)
+
+## Tech stack
+
+**Languages**<br>
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square) ![DAX](https://img.shields.io/badge/DAX-5C2D91?style=flat-square)
+
+**Data warehouse and modeling**<br>
+![BigQuery](https://img.shields.io/badge/BigQuery-4285F4?style=flat-square&logo=googlebigquery&logoColor=white) ![dbt](https://img.shields.io/badge/dbt-FF694B?style=flat-square&logo=dbt&logoColor=white) ![DuckDB](https://img.shields.io/badge/DuckDB-333333?style=flat-square&logo=duckdb&logoColor=white)
+
+**Analysis and visualization**<br>
+![Power BI](https://img.shields.io/badge/Power_BI-B8860B?style=flat-square) ![pandas](https://img.shields.io/badge/pandas-150458?style=flat-square&logo=pandas&logoColor=white) ![Plotly Dash](https://img.shields.io/badge/Plotly_Dash-3F4F75?style=flat-square&logo=plotly&logoColor=white) ![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white)
+
+**Automation and quality**<br>
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white) ![pytest](https://img.shields.io/badge/pytest-0A9EDC?style=flat-square&logo=pytest&logoColor=white) ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
 
 ## Featured projects
 
@@ -29,7 +43,7 @@ I build data projects from the public source to the answer, and I write down wha
 
 **Worth a look:** the 768 missing cost rows, traced to four full days with no published data. A dbt test now fails if a new gap appears.
 
-`Python` `BigQuery` `dbt` `GitHub Actions`
+`Python` `BigQuery` `dbt` `GitHub Actions` `Power BI` · [Report screenshots](https://github.com/carlosMartinez93/ons-energy-pipeline#power-bi-report)
 
 ### [Brazilian Energy Matrix](https://github.com/carlosMartinez93/brazil-energy-matrix)
 
@@ -39,11 +53,12 @@ I build data projects from the public source to the answer, and I write down wha
 
 **Worth a look:** the solar series jumps in May 2023, so the dashboard refuses to compare years across that break.
 
-`Python` `Plotly Dash` `SQL` `pytest` · built on the ONS Energy Pipeline above
+`Python` `Plotly Dash` `SQL` `pytest` · [Live dashboard](https://brazil-energy-matrix.onrender.com) (free server, first load can take about 1 minute) · built on the ONS Energy Pipeline above
 
-## Tools
+### [NYC Yellow Taxi Analytics](https://github.com/carlosMartinez93/nyc-taxi-analytics)
 
-- **Modeling and SQL:** dbt, BigQuery, DuckDB
-- **Python:** pandas, Plotly Dash, Streamlit
-- **BI:** Power BI (DAX, star schema)
-- **Automation:** GitHub Actions
+**Question:** where, when and through which channel does a cab earn the most?
+
+**Answer:** yellow taxi trips grew 7.4% in 2024, and app-booked trips explain 99% of the increase. Airports earn less per mile than Manhattan but more per occupied hour.
+
+`Python` `DuckDB` `SQL` · 114 million trips, 2022 to 2024
