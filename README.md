@@ -9,6 +9,8 @@ I build data projects from the public source to the answer, and I write down wha
 
 [Microsoft Certified: Power BI Data Analyst Associate (PL-300)](https://learn.microsoft.com/api/credentials/share/pt-br/carlos-martinez-5313/20A8B70ACBFC3A51?sharingId=7F013E0968607883)
 
+Executive MBA (FGV, electric power sector), postgraduate specialization in Business Intelligence (PUC-Rio) and a degree in Electrical Engineering.
+
 ## Tech stack
 
 **Languages**<br>
