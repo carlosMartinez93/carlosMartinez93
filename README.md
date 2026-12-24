@@ -27,7 +27,7 @@ Executive MBA (FGV, electric power sector), postgraduate specialization in Busin
 
 ## Featured projects
 
-### [Fuel Weather ELT](https://github.com/carlosMartinez93/Fuel_Weather_ELT)
+### [Fuel Weather ELT](https://github.com/carlosMartinez93/fuel-weather-ELT)
 
 **Question:** does rainfall in sugarcane regions help explain ethanol and gasoline prices in Brazil?
 
@@ -35,7 +35,7 @@ Executive MBA (FGV, electric power sector), postgraduate specialization in Busin
 
 **What runs today:** a daily ELT on GitHub Actions and a public fuel price dashboard fed by the same pipeline.
 
-`Python` `BigQuery` `dbt` `GitHub Actions` · [Live dashboard](https://carlosmartinez93.github.io/Fuel_Weather_ELT/dashboard/) · [dbt docs](https://carlosmartinez93.github.io/Fuel_Weather_ELT/)
+`Python` `BigQuery` `dbt` `GitHub Actions` · [Live dashboard](https://carlosmartinez93.github.io/fuel-weather-ELT/dashboard/) · [dbt docs](https://carlosmartinez93.github.io/fuel-weather-ELT/)
 
 ### [ONS Energy Pipeline](https://github.com/carlosMartinez93/ons-energy-pipeline)
 
