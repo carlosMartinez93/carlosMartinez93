@@ -66,3 +66,14 @@ Executive MBA (FGV, electric power sector), postgraduate specialization in Busin
 **Answer:** yellow taxi trips grew 7.4% in 2024, and app-booked trips explain 99% of the increase. Airports earn less per mile than Manhattan but more per occupied hour.
 
 `Python` `DuckDB` `SQL` · 114 million trips, 2022 to 2024
+
+
+### [Solar Retention and Referral Study](https://github.com/carlosMartinez93/solar-retention-referral-study)
+
+*Applied study with public telecom data and simulated referrals.*
+
+**Question:** who is likely to cancel a solar subscription, and is a higher referral reward worth it?
+
+**Answer:** the 20% highest-risk customers hold 48% of cancellations. The higher reward should be piloted, not scaled, because the simulated test was underpowered.
+
+`Python` `scikit-learn` `statsmodels` · churn propensity, A/B testing, cohorts
